@@ -1,0 +1,46 @@
+# Autotools / libtool generated files
+/aclocal.m4
+/autom4te.cache/
+/build-aux/
+/m4/
+/configure
+/ltmain.sh
+/libtool
+/config.lt
+/Makefile.in
+/src/Makefile.in
+/tests/Makefile.in
+/config.log
+/config.status
+/compile
+/depcomp
+/install-sh
+/missing
+/test-driver
+/py-compile
+
+# Build products
+Makefile
+/src/Makefile
+/tests/Makefile
+*.o
+*.lo
+*.la
+/src/.libs/
+/src/.deps/
+/tests/.deps/
+/tests/test_core
+/tests/*.log
+/tests/*.trs
+*.tar.gz
+*.tar.xz
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Editor / OS noise
+*~
+*.swp
+.DS_Store
+/tests/.libs/

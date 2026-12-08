@@ -1,0 +1,5 @@
+#!/bin/sh
+# Run the Python TUI against the in-tree C library (build first).
+set -eu
+here=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+exec "${PYTHON:-python3}" "$here/python/pi_tui.py" "$@"
